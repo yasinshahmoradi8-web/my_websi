@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title> BARCELONA </title>
+    <style>
+    
+    body {
+        background-color: #c9c8f0;
+        font-family: Arial;
+        direction: rtl;
+        text-align: center;
+    }
+
+    h1 {
+        color: #2c3e50;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    form {
+        background: rgb(161, 209, 221);
+        width: 400px;
+        margin: 30px auto;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    input {
+        width: 90%;
+        padding: 8px;
+        margin: 5px 0;
+    }
+
+    button {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        border-radius: 5px;
+        cursor: pointer; 
+    }
+    .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+}
+.card { 
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+}
+.card {
+    background: white;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+@media (max-width: 768px) {
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form {
+        width: 90%;
+    }
+
+    img {
+        width: 90%;
+    }
+}
+
+</style>
+</head><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<br><br>
+<script>
+    function changeText() {
+        document.getElementById("text").innerText = "متن عوض شد 😄";
+    }
+</script>
+<script> 
+</script>
+
+<body>
+
+    <h1> visca barca </h1>
+    <p>  اسم من یاسین شاهمرادی است و این اولین سایت طراحی شده توسط من هستش</p>
+
+</body>
+</html>
+<br><br>
+<h2>  : درباره من </h2>
+<h3> من یاسین شاهمرادی هستم و در شهر تهران زندگی کنم </h3>
+<h5> با لینک زیر هم میتونید مستقیم وارد سایت رسمی بارسلونا بشید : </h5>
+<a href="https://www.fcbarcelona.com" target="_blank">بارسلونا</a>
+
+<p id="text">روی من کلیک کنی عوض میشم </p>
+<br><br>
+<button onclick="changeText()">کلیک کن</button>
+
+
+ <h6> _______________________________________________________________________________ </h6>
+                                                 امار مسی در این فصل لیگ امریکا:
+<img src="pic.jpg" alt=" توضیح عکس " width="300">
+<br><br><br><br>
+بریم سراغ مهارت هایی که دوست دارم یاد بگیرم :
+<ul>
+    <li>  ارتقا دادن سایت</li>
+    <li> پیشرفت کردن در نوشتن کد</li>
+</ul>
+<h2> ثبت‌ نام</h2>
+
+<form>
+    <label>نام:</label><br>
+    <input type="text"><br><br>
+
+    <label>ایمیل:</label><br>
+    <input type="email"><br><br>
+
+    <label>رمز عبور:</label><br>
+    <input type="password"><br><br>
+
+    <label>  شماره تلفن :</label><br>
+    <input type="number"><br><br>
+
+    <button style="padding:10px 20px;">ارسال</button>
+</form>
+<h2>کارت‌ها</h2>
+
+<div class="cards">
+    <div class="card">
+        <h3>HTML</h3>
+        <p>ساختار سایت</p>
+    </div>
+
+    <div class="card">
+        <h3>CSS</h3>
+        <p>طراحی و ظاهر</p>
+    </div>
+
+<div class="card">
+    <h3> فوتبال </h3>
+    <p> ورزش مورد علاقه من</p>
+</div>
+
